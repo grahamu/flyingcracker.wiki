@@ -28,12 +28,10 @@ weather files:
 1.  $ pip install virtualenv
 2.  $ virtualenv flyingcracker
 3.  $ cd flyingcracker
-
 4.  $ mkdir media
 5.  $ cd media
 6.  $ mkdir weather  (move the weather files into weather via $ cp or in finder)
 7.  $ cd ../
-
 8.  $ source bin/activate
 9.  $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=fc3
 10.  $ cd src/fc3
