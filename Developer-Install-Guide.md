@@ -20,25 +20,25 @@ weather files:
 
 #####now in the terminal:#####
 
-+  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin  (# note: Path= refers to path where postgres.app was installed)
-+  $ pg_restore -d flyingcracker -O -h localhost ~/Downloads/fc3.dump
+1.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin  (# note: Path= refers to path where postgres.app was installed)
+2.  $ pg_restore -d flyingcracker -O -h localhost ~/Downloads/fc3.dump
 
 #####Navigate within terminal to the directory in which you would like to install the environment#####
 
-+  $ pip install virtualenv
-+  $ virtualenv flyingcracker
-+  $ cd flyingcracker
+1.  $ pip install virtualenv
+2.  $ virtualenv flyingcracker
+3.  $ cd flyingcracker
 
-+ $ mkdir media
-+ $ cd media
-+  $ mkdir weather  (move the weather files into weather via $ cp or in finder)
-+  $ cd ../
+4.  $ mkdir media
+5.  $ cd media
+6.  $ mkdir weather  (move the weather files into weather via $ cp or in finder)
+7.  $ cd ../
 
-+  $ source bin/activate
-+  $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=fc3
-+  $ cd src/fc3
-+  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
-+  $ pip install -U -r requirements.pip
+8.  $ source bin/activate
+9.  $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=fc3
+10.  $ cd src/fc3
+11.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
+12.  $ pip install -U -r requirements.pip
 
 
 #####In order to run the server you will have to specify a settings file to use, fc3/settings/dev.py is designed to be run on a local development server#####
