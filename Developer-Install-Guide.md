@@ -9,6 +9,8 @@ weather files:
    cbtv.txt
    noaa-COZ012.txt
 
+Also please follow this guide to setup a sshkey and copy it into your github account: [sshkey creation](http://superuser.com/questions/760907/forgot-password-to-id-rsa)
+
 ###please follow the following steps exactly to install the Flying Cracker Repo on your machine###
 
 #####First to setup up postgres database:#####
