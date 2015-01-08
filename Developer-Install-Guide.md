@@ -40,7 +40,7 @@ Also please follow this guide to setup a sshkey and copy it into your github acc
 11.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
 12.  $ pip install -U -r requirements.pip
 
-Now in your favorite text editor you'll need to go into dev.py and enter your use name for your database and a password if you specified one
+Now in your favorite text editor you'll need to go into fc3/settings/dev.py and enter your use name for your database and a password if you specified one
 
 #####In order to run the server you will have to specify a settings file to use, fc3/settings/dev.py is designed to be run on a local development server#####
 
