@@ -2,14 +2,16 @@
 
 Before you start you will need more files than are included in this repository.
 
-files: 
-fc3.dump (please keep this file in your ~/downloads folder)
+files (please keep all these files in your ~/downloads folder): 
+fc3.dump 
+settings_local.py (for current master branch)
+secrets.json (for restructure-layout-2 branch)
 weather files:
    cbac.txt
    cbtv.txt
    noaa-COZ012.txt
 
-Also please follow this guide to setup a sshkey and copy it into your github account: [sshkey creation](http://superuser.com/questions/760907/forgot-password-to-id-rsa)
+If you don't have ssh please follow this guide to setup a sshkey and copy it into your github account: [sshkey creation](http://superuser.com/questions/760907/forgot-password-to-id-rsa)
 
 ###please follow the following steps exactly to install the Flying Cracker Repo on your machine###
 
@@ -32,16 +34,26 @@ Also please follow this guide to setup a sshkey and copy it into your github acc
 3.  $ cd flyingcracker
 4.  $ mkdir media
 5.  $ cd media
-6.  $ mkdir weather  (move the weather files into weather via $ cp or in finder)
+6.  $ mkdir weather  (move the weather files into weather via $ cp ~/Downloads/[file name] weather, or in finder)
 7.  $ cd ../
 8.  $ source bin/activate
 9.  $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=fc3
 10.  $ cd src/fc3
+
+---------for installing current master branch------------
 11.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
 12.  $ pip install -U -r requirements.pip
 
-Now in your favorite text editor you'll need to go into fc3/settings/dev.py and enter your user name for your database and a password if you specified one
+Now you'll need to copy settings_local.py into the current directory (src/fc3) and edit the file to match the user name for the database that you created in postgres
 
-#####In order to run the server you will have to specify a settings file to use, fc3/settings/dev.py is designed to be run on a local development server#####
+---------for installing restructure-layout-2 branch-------
+11.  $ git pull origin restructure-layout-2
+12.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
+13.  $ pip install -U -r requirements/dev.txt
+14.  $ cd fc3/settings
+15.  $ cp devgraham.py dev[yourname].py
 
-$ python manage.py runserver --settings=fc3.settings.dev
+16.  Open the file you have just created in your texteditor and edit the database config information 'USER' field to the name that you created for your database.  Password is blank by default.
+17.  $ cd ../../
+18.  $ python manage.py runserver settings=fc3.settings.dev[yourname]
+
