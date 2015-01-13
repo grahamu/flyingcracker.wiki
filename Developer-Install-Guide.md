@@ -41,12 +41,14 @@ If you don't have ssh please follow this guide to setup a sshkey and copy it int
 10.  $ cd src/fc3
 
 ---------for installing current master branch------------
+
 11.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
 12.  $ pip install -U -r requirements.pip
 
 Now you'll need to copy settings_local.py into the current directory (src/fc3) and edit the file to match the user name for the database that you created in postgres
 
 ---------for installing restructure-layout-2 branch-------
+
 11.  $ git pull origin restructure-layout-2
 12.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
 13.  $ pip install -U -r requirements/dev.txt
