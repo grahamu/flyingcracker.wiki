@@ -25,6 +25,10 @@
 
 **Committing**
 * $ git add file1 file2 file3   
+* $ git add .  # looks at the working tree and adds all those paths to the staged changes if they are either changed or are new and not ignored, it does not stage any 'rm' actions.
+* $ git add -u  # looks at all the currently tracked files and stages the changes to those files if they are different or if they have been removed. It does not add any new files, it only stages changes to already tracked files.
+* $ git add -A  # is a handy shortcut for doing both.  
+
 * $ git commit -m "message"   
 --or--   
 git commit -a -m "message" # for all files   
