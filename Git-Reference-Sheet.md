@@ -1,19 +1,19 @@
 **Git Commands Reference** 
 
-**References:  **
+**References:**
  
    http://www-cs-students.stanford.edu/~blynn/gitmagic/   
    http://book.git-scm.com/   
    http://sysmonblog.co.uk/misc/git_by_example/   
    http://www.markus-gattol.name/ws/scm.html  
 
-**What has changed?  ** 
+**What has changed?** 
 * $ git status   
 * $ git diff # changes not yet staged for commit   
 * $ git diff --cached # changes staged for commit   
 
 
-**Reviewing history   **
+**Reviewing history**
 * $ git log   
 * http://book.git-scm.com/3_reviewing_history_-_git_log.html   
 
