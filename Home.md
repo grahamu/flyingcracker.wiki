@@ -2,9 +2,11 @@
 
 Flyingcracker.com has been serving the local community of Crested Butte for over 10 years.  This is the code base for the new and improved flyingcracker.com which is written entirely in python using the django web framework.  
 
-Index:
-[Local Install Guide](https://github.com/grahamu/flyingcracker/wiki/Developer-Install-Guide)
-[Staging Install Guide]
+Index:   
+Install Guides:   
+[Local Install Guide](https://github.com/grahamu/flyingcracker/wiki/Developer-Install-Guide)   
+[Staging Install Guide](https://github.com/grahamu/flyingcracker/wiki/Staging-Install-Guide)  
+ 
 
 [Git Cheatsheet]
 
