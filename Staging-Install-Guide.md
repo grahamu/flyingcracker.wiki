@@ -16,7 +16,7 @@ same password[enter]
 --or--   
 * $ ssh **host_name**.webfactional.com #enter your password   
 * $ vim ~/.ssh/authorized_keys and paste the public key into that file.    
-Now try logging off with $ exit and then $ ssh <remote_host> and it should auto login
+Now try logging off with $ exit and then $ ssh _remote_host_ and it should auto login
 
 
 --These next steps will be executed from within the server--
