@@ -8,5 +8,5 @@ Install Guides:
 [Staging Install Guide](https://github.com/grahamu/flyingcracker/wiki/Staging-Install-Guide)  
  
 
-[Git Cheatsheet]
+[Git Cheatsheet](https://github.com/grahamu/flyingcracker/wiki/Git-Reference-Sheet)
 
