@@ -4,7 +4,7 @@ To enable auto-login to the server (this is very simple) you can follow these st
 
 --if you don't have an ssh public/private key pair you can create a new one--
 
-* $ ssh key-gen [enter]   
+* $ ssh-keygen -t rsa -C "your_email@example.com" [enter]   
 enter directory, just press:[enter]   
 type a password if you'd like [enter]   
 same password[enter]  
