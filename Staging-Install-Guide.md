@@ -9,6 +9,7 @@ enter directory, just press:[enter]
 type a password if you'd like [enter]   
 same password[enter]  
 * $ vim ~/.ssh/id_rsa.pub then copy the entire key
+* $ chmod 600 ~/.ssh/authorized_keys
 
 --Next you'll login to the server--
 
