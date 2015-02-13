@@ -30,4 +30,18 @@ Now try logging off with $ exit and then $ ssh _remote_host_ and it should auto 
 * cd into the webapp, e.g. $ cd /home/graham/webapps/fc3staging
 * rm -R myproject   # we won't need that  
 * $ virtualenv .  
-* 
+* $ source bin/activate  
+* $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=fc3  
+* $ cd src/fc3  
+* $ git checkout staging  
+* $ pip install -U -r requirements/staging.txt  
+
+--scp the secrets.py file into fc3/settings--  
+
+* $ python manage.py syncdb --settings=fc3.settings.staging  
+* $ python manage.py collectstatic --settings=fc3.settings.staging  
+
+cd back to the root of the project and then cd apache2/conf, open httpd.conf and modify all of the paths to point to the correct directories.  
+
+
+cd back to the root of the project, $ apache2/bin/restart
