@@ -24,4 +24,10 @@ Now try logging off with $ exit and then $ ssh _remote_host_ and it should auto 
 
 * $ easy_install-2.7 pip #this installs the version of pip that uses python 2.7, required for django use.
 * $ pip install virtualenv
-* $ pip install virtualenvwrapper
+
+--installing setting up the environment--  
+
+* cd into the webapp, e.g. $ cd /home/graham/webapps/fc3staging
+* rm -R myproject   # we won't need that  
+* $ virtualenv .  
+* 
