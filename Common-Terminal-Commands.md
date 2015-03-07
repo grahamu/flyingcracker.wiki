@@ -1,0 +1,1 @@
+pip -U -r "file_name"    #-U is upgrade, -r is for the filename
