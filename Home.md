@@ -9,4 +9,5 @@ Install Guides:
 [linux Install Hints](https://github.com/grahamu/flyingcracker/wiki/Linux-Hints) 
 
 [Git Cheatsheet](https://github.com/grahamu/flyingcracker/wiki/Git-Reference-Sheet)
+[Common Terminal Commands](https://github.com/grahamu/flyingcracker/wiki/Common-Terminal-Commands)
 
