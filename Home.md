@@ -1,6 +1,6 @@
 ##Welcome to the Flyingcracker wiki!##
 
-Flyingcracker.com has been serving the local community of Crested Butte for over 10 years.  This is the code base for the new and improved flyingcracker.com which is written entirely in python using the django web framework.  
+Flyingcracker.com has served friends and members of the Crested Butte community since 2000.  This code base is the new and improved flyingcracker.com, written in Python using the Django web framework.  
 
 Index:   
 Install Guides:   
