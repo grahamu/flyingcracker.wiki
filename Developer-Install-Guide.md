@@ -37,13 +37,13 @@ If you don't have ssh please follow this guide to setup a sshkey and copy it int
 6.  $ mkdir weather  (move the weather files into weather via $ cp ~/Downloads/[file name] weather, or in finder)
 7.  $ cd ../
 8.  $ source bin/activate
-9.  $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=fc3
-10.  $ cd src/fc3
+9.  $ pip install -e git+ssh://git@github.com/grahamu/flyingcracker.git#egg=flyingcracker_project
+10.  $ cd src/flyingcracker_project
 
 ---------for installing current master branch------------
 
 11.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
-12.  $ pip install -U -r requirements.pip
+12.  $ pip install -U -r requirements-dev.txt
 
 Now you'll need to copy settings_local.py into the current directory (src/fc3) and edit the file to match the user name for the database that you created in postgres
 
@@ -51,11 +51,11 @@ Now you'll need to copy settings_local.py into the current directory (src/fc3) a
 
 11.  $ git pull origin restructure-layout-2
 12.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin 
-13.  $ pip install -U -r requirements/dev.txt
+13.  $ pip install -U -r requirements-dev.txt
 14.  $ cd fc3/settings
 15.  $ cp devgraham.py dev[yourname].py
 
 16.  Open the file you have just created in your texteditor and edit the database config information 'USER' field to the name that you created for your database.  Password is blank by default.
 17.  $ cd ../../
-18.  $ python manage.py runserver settings=fc3.settings.dev[yourname]
+18.  $ python manage.py runserver settings=config.settings.dev[yourname]
 
