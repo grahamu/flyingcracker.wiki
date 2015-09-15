@@ -1,6 +1,6 @@
 Staging branch code is deployed to Webfaction and served by ullrichsoftware.com.
 
---Deployment--
+# Deployment
 
 Requires SSH access to the Webfaction server. See instructions at the bottom of this page.
 
@@ -11,7 +11,7 @@ From the flyingcracker-project directory:
 This command invokes ansible-playbook using our "hosts" and "staging.yml" files.
 
 
-Adding an SSH key to Webfaction
+# Adding an SSH key to Webfaction
 
 --If you don't have an ssh public/private key pair you can create a new one--
 
