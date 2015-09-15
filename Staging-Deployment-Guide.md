@@ -17,7 +17,7 @@ Use the `-vvv` option for verbose output.
 
 If you don't have an SSH public/private key pair you can create a new one:
 
-    $ ssh-keygen -t rsa -C "your_email@example.com"
+    `$ ssh-keygen -t rsa -C "your_email@example.com"`
 
 1. Copy your public key found at ~/.ssh/id_rsa.pub.
 
