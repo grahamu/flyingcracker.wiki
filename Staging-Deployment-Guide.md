@@ -7,9 +7,10 @@ Requires SSH access to the Webfaction server. See instructions at the bottom of 
 From the flyingcracker-project directory invoke these commands:
 
     cd ansible
-    ansible-playbook -i hosts staging.yml -vvv
+    ansible-playbook -i hosts staging.yml
 
 This command invokes ansible-playbook using our "hosts" and "staging.yml" files.
+Use the `-vvv` option for verbose output.
 
 
 ## Adding an SSH key to Webfaction
