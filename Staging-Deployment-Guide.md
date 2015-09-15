@@ -23,9 +23,8 @@ If you don't have an SSH public/private key pair you can create a new one:
 
 1. Transfer your public key to the Webfaction server:
 
-      `$ ssh <username>@<host name>.webfactional.com`
-
-      `$ vim ~/.ssh/authorized_keys`
+    `$ ssh <username>@<host name>.webfactional.com
+     $ vim ~/.ssh/authorized_keys`
 
 1. Paste your public key into that file.
 
