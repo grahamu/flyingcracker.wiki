@@ -19,14 +19,14 @@ If you don't have an SSH public/private key pair you can create a new one:
 
     $ ssh-keygen -t rsa -C "your_email@example.com"
 
-Copy your public key found at ~/.ssh/id_rsa.pub.
+1 Copy your public key found at ~/.ssh/id_rsa.pub.
 
-Transfer your public key to the Webfaction server:
+2 Transfer your public key to the Webfaction server:
 
     $ ssh <username>@<host name>.webfactional.com
     $ vim ~/.ssh/authorized_keys
 
-Paste your public key into that file.
+3 Paste your public key into that file.
 
     $ chmod 600 ~/.ssh/authorized_keys
 
