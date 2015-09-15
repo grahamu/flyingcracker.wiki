@@ -31,4 +31,4 @@ If you don't have an SSH public/private key pair you can create a new one:
 
       `$ chmod 600 ~/.ssh/authorized_keys`
 
-Now try logging off with $ exit and then $ ssh your_remote_host and it should auto login.
+Now try logging off with `$ exit` and then `$ ssh your_remote_host` and it should auto login.
