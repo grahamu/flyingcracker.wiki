@@ -17,17 +17,17 @@ Use the `-vvv` option for verbose output.
 
 If you don't have an SSH public/private key pair you can create a new one:
 
-    `$ ssh-keygen -t rsa -C "your_email@example.com"`
+    $ ssh-keygen -t rsa -C "your_email@example.com"
 
 1. Copy your public key found at ~/.ssh/id_rsa.pub.
 
 1. Transfer your public key to the Webfaction server:
 
-      $ ssh <username>@<host name>.webfactional.com
-      $ vim ~/.ssh/authorized_keys
+      `$ ssh <username>@<host name>.webfactional.com`
+      `$ vim ~/.ssh/authorized_keys`
 
 1. Paste your public key into that file.
 
-      $ chmod 600 ~/.ssh/authorized_keys
+      `$ chmod 600 ~/.ssh/authorized_keys`
 
 Now try logging off with $ exit and then $ ssh your_remote_host and it should auto login.
