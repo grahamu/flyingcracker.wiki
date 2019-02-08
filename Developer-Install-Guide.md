@@ -1,4 +1,18 @@
-##This is the developer install guide##
+
+### Install PostgreSQL
+
+1.  download [Postgres](http://postgresapp.com/)
+2.  run the dmg (it should cause an elephant to appear in the top navbar)
+3.  click on the elephant, open psql
+4.  `create database flyingcracker;`
+
+### Restore database dump
+```
+$ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin  (# note: Path= refers to path where postgres.app was installed)
+$ pg_restore -d flyingcracker -O -h localhost ~/Downloads/fc3.dump
+```
+
+### Obtain support files
 
 Before you start you will need more files than are included in this repository.
 
@@ -13,21 +27,6 @@ Weather files:
 - cbac.txt
 - cbtv.txt
 - noaa-COZ012.txt
-
-If you don't have ssh please follow this guide to setup a sshkey and copy it into your github account: [sshkey creation](http://superuser.com/questions/760907/forgot-password-to-id-rsa)
-
-### Install PostgreSQL
-
-1.  download [Postgres](http://postgresapp.com/)
-2.  run the dmg (it should cause an elephant to appear in the top navbar)
-3.  click on the elephant, open psql
-4.  `create database flyingcracker;`
-
-### Restore database dump
-```
-$ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin  (# note: Path= refers to path where postgres.app was installed)
-$ pg_restore -d flyingcracker -O -h localhost ~/Downloads/fc3.dump
-```
 
 ### Need to work on following steps!
 
@@ -63,3 +62,6 @@ Now you'll need to copy settings_local.py into the current directory (src/fc3) a
 17.  $ cd ../../
 18.  $ python manage.py runserver settings=config.settings.dev[yourname]
 
+### SSH configuration
+
+If you don't have ssh please follow this guide to setup a sshkey and copy it into your github account: [sshkey creation](http://superuser.com/questions/760907/forgot-password-to-id-rsa).
