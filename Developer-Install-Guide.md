@@ -2,30 +2,34 @@
 
 Before you start you will need more files than are included in this repository.
 
-files (please keep all these files in your ~/downloads folder): 
-fc3.dump 
-settings_local.py (for current master branch)
-secrets.json (for restructure-layout-2 branch)
-weather files:
-   cbac.txt
-   cbtv.txt
-   noaa-COZ012.txt
+General files (please keep all these files in your ~/downloads folder):
+
+- fc3.dump 
+- settings_local.py (for current master branch)
+- secrets.json (for restructure-layout-2 branch)
+
+Weather files:
+
+- cbac.txt
+- cbtv.txt
+- noaa-COZ012.txt
 
 If you don't have ssh please follow this guide to setup a sshkey and copy it into your github account: [sshkey creation](http://superuser.com/questions/760907/forgot-password-to-id-rsa)
 
-###please follow the following steps exactly to install the Flying Cracker Repo on your machine###
-
-#####First to setup up postgres database:#####
+### Install PostgreSQL
 
 1.  download [Postgres](http://postgresapp.com/)
 2.  run the dmg (it should cause an elephant to appear in the top navbar)
 3.  click on the elephant, open psql
-4.  # create database flyingcracker;
+4.  `create database flyingcracker;`
 
-#####now in the terminal:#####
+### Restore database dump
+```
+$ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin  (# note: Path= refers to path where postgres.app was installed)
+$ pg_restore -d flyingcracker -O -h localhost ~/Downloads/fc3.dump
+```
 
-1.  $ export PATH=$PATH:/Applications/Postgres.app/Contents/Versions/9.4/bin  (# note: Path= refers to path where postgres.app was installed)
-2.  $ pg_restore -d flyingcracker -O -h localhost ~/Downloads/fc3.dump
+### Need to work on following steps!
 
 #####Navigate within terminal to the directory in which you would like to install the environment#####
 
